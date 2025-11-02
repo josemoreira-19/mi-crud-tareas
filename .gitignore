@@ -1,0 +1,21 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración del editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de configuración local
+includes/config_local.php
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Dependencias y carpetas de sistema
+/vendor/
+node_modules/

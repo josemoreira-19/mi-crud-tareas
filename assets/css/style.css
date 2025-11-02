@@ -1,0 +1,52 @@
+/**
+ * Estilos personalizados para la aplicación de tareas
+ * Incluye gradientes, animaciones y diseño responsivo
+ */
+
+/* Fondo con gradiente para páginas de login/registro */
+body.bg-gradient {
+  /* Gradiente diagonal con tres colores */
+  background: linear-gradient(135deg, #0f172a 0%, #0ea5a4 40%, #7c3aed 100%);
+  min-height: 100vh;  /* Asegura que el fondo cubra toda la pantalla */
+  color: #fff;        /* Texto blanco para mejor contraste */
+}
+
+/* Estilo de tarjetas */
+.card { 
+  border-radius: 12px;  /* Esquinas redondeadas para todas las tarjetas */
+}
+
+/* Efectos de hover para tarjetas de tareas */
+.task-card { 
+  /* Transición suave para transform y sombra */
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+/* Efecto de elevación al pasar el mouse */
+.task-card:hover { 
+  transform: translateY(-6px);                    /* Eleva la tarjeta */
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);      /* Sombra más pronunciada */
+}
+
+/* Botones con gradiente */
+.btn-primary { 
+  background: linear-gradient(90deg,#6d28d9,#1e293b);  /* Gradiente morado a azul */
+  border: none;
+}
+
+.btn-success { 
+  background: linear-gradient(90deg,#059669,#10b981);  /* Gradiente verde */
+  border: none;
+}
+
+/* Contenedor principal */
+.container { 
+  max-width: 1100px;  /* Ancho máximo para mejor legibilidad */
+}
+
+/* Ajustes para dispositivos móviles */
+@media (max-width: 768px) {
+  .task-card { 
+    margin-bottom: 12px;  /* Espacio entre tarjetas en móvil */
+  }
+}
